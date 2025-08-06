@@ -1,0 +1,27 @@
+@use '../custom' as *;
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(4, 63, 55) rgb(191, 202, 216);
+  }
+.escalar{
+    transition-property: transform;
+    transition-duration: .3s;
+
+    &:hover{
+        transform: scale(1.2);
+        color: $morado;
+    }
+}
+
+.btn-escalados{
+    transition-property: transform;
+    transition-duration: .3s;
+    border-radius: 1rem;
+    &:hover{
+        transform: scale(1.1);
+    }
+}
+.barra{
+    border-radius: 1rem;
+}
